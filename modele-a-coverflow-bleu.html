@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mémoire du Château — Modèle A (Club Privé &amp; Coverflow 3D) | Château de Miremont</title>
+  <link rel="stylesheet" href="modele-a.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <img src="assets/logo-v4-6.png" alt="Logo Cercle International du Château de Miremont" />
+      <div>
+        <h1>La Mémoire du Château</h1>
+        <span>Modèle A · Club Privé &amp; Coverflow 3D</span>
+      </div>
+    </div>
+    <nav class="model-nav" aria-label="Comparer les modèles">
+      <a class="model-link active" href="modele-a-coverflow-bleu.html">Modèle A · Coverflow 3D</a>
+      <a class="model-link" href="modele-b-livre-archives.html">Modèle B · Livre d'Archives</a>
+    </nav>
+  </header>
+
+  <!-- 1. PATRIMOINE & ORIGINES — FOND CRÈME #F5F0E6 -->
+  <section class="intro-section" aria-labelledby="intro-title">
+    <div class="container-miremont intro-grid">
+      <div class="intro-copy">
+        <span class="eyebrow">Patrimoine &amp; Origines · Feluy, Hainaut</span>
+        <h2 id="intro-title" class="m4-title-bar">La Mémoire du Château</h2>
+        <p>Miremont (<em>mont de la paix</em> en hébreu) est un lieu-dit situé à l'extérieur du village de Feluy (Seneffe), dans le Hainaut.</p>
+        <p>Bâtie en 1853 par François de Lalieux de La Rocq, la propriété est aujourd'hui portée par ses descendants, Charles-Antoine et Nicolas Paternostre de La Mairieu.</p>
+      </div>
+      <figure class="m4-framed-photo">
+        <img src="assets/histoire/chateau-carte-postale.png" alt="Le Château de Miremont à Feluy, carte postale ancienne" />
+        <figcaption>Le Château de Miremont à Feluy, carte postale ancienne</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. UNE LIGNÉE FAMILIALE — FOND BLEU NUIT #001F3F + TOILE DE JOUY INVERSÉE + FIL D'OR LUMINEUX -->
+  <section class="coverflow-section" aria-label="Une lignée familiale">
+    <div class="boudoir-wallpaper" aria-hidden="true"></div>
+    <div class="container-miremont">
+      <div class="section-heading">
+        <span class="eyebrow">1853 — 1964 · Cinq générations</span>
+        <h2>Une lignée familiale</h2>
+        <div class="gold-rule"></div>
+      </div>
+
+      <div class="cf-thread-bar" id="cfThread" aria-label="Chronologie de la lignée">
+        <div class="cf-thread-track"><div class="cf-thread-fill" id="cfThreadFill"></div></div>
+      </div>
+    </div>
+
+    <div class="coverflow-stage">
+      <button type="button" class="cf-nav-btn cf-prev" id="cfPrev" aria-label="Génération précédente">&#8249;</button>
+      <div class="cf-track" id="cfTrack"></div>
+      <button type="button" class="cf-nav-btn cf-next" id="cfNext" aria-label="Génération suivante">&#8250;</button>
+    </div>
+    <div class="cf-dots" id="cfDots"></div>
+  </section>
+
+  <!-- 3. ARCHIVES FAMILIALES — FOND CRÈME #F5F0E6 + GALERIE MODÈLE 4 « CLUB PRIVÉ » -->
+  <section class="album-section" aria-labelledby="album-title">
+    <div class="container-miremont">
+      <div class="album-head">
+        <span class="eyebrow">Archives familiales</span>
+        <h2 id="album-title" class="m4-title-bar">Album de famille &amp; portraits du château</h2>
+      </div>
+      <div class="m4-gallery-grid" id="albumGrid"></div>
+    </div>
+  </section>
+
+  <!-- 4. FAIT HISTORIQUE & UN TOURNANT HISTORIQUE — FOND BLEU NUIT #001F3F -->
+  <section class="stories-section" aria-label="Histoire et renaissance du domaine">
+    <div class="container-miremont stories-grid">
+      <article class="story-card">
+        <span class="eyebrow">Seconde Guerre mondiale · Mémoire du parc</span>
+        <h3 class="m4-title-bar">Fait historique</h3>
+        <p>Durant la Seconde Guerre mondiale, alors que la famille s'était réfugiée dans le Sud de la France, notre grand-père, Constant de Montpellier d'Annevoie, découvrit à son retour de permission le château occupé par l'armée allemande.</p>
+        <p>Celle-ci plia bagage dès le lendemain sans causer le moindre dégât, cédant la place aux troupes françaises. Ces dernières s'empressèrent de visiter la cave familiale : trop occupées à en savourer les grands crus pour ouvrir le feu, elles épargnèrent involontairement le domaine des répliques ennemies. De cette période mouvementée, le parc conserve encore l'empreinte de plusieurs tranchées, où ont été retrouvés casques et fusils d'époque.</p>
+      </article>
+
+      <article class="story-card">
+        <span class="eyebrow">1989 — Aujourd'hui · Renaissance</span>
+        <h3 class="m4-title-bar">Un tournant historique</h3>
+        <p>Transmise par nos parents en 1989 puis animée au rythme de réceptions, la propriété a suspendu ses activités au début des années 2000 pour des raisons familiales.</p>
+        <p>Après des années de bataille successorale éprouvante et la menace bien réelle d'une dispersion patrimoniale, nous, héritiers, avons fait le choix audacieux de la réappropriation. Nous avons uni nos forces pour transformer ce poids familial en un véritable levier d'avenir. Notre ambition : dépasser la simple sauvegarde patrimoniale en fondant le Cercle International du Château de Miremont. En croisant nos réseaux respectifs, nous faisons de la propriété un carrefour stratégique articulé autour d'un véritable écosystème.</p>
+        <div class="story-signature">Charles-Antoine &amp; Nicolas</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. LES BLASONS D'ORIGINE — FOND CRÈME #F5F0E6 -->
+  <section class="blasons-section" aria-label="Les blasons familiaux">
+    <div class="container-miremont">
+      <div class="blasons-head">
+        <span class="eyebrow">Héraldique · Armoiries familiales</span>
+        <h2>Les blasons</h2>
+        <div class="gold-rule"></div>
+      </div>
+      <div class="blasons-grid" id="blasonsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Agrandissement photo">
+    <button type="button" class="lightbox-close" id="lbClose" aria-label="Fermer">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lbImg" src="" alt="" />
+      <p id="lbCap"></p>
+    </div>
+  </div>
+
+  <script src="memoire-full-data.js"></script>
+  <script src="modele-a.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mémoire du Château — 3 Propositions | Château de Miremont</title>
+  <link rel="stylesheet" href="memoire.css" />
+</head>
+<body class="variant-1">
+  <header class="top-bar">
+    <div class="brand">
+      <img src="assets/logo-v4-6.png" alt="Logo Cercle International du Château de Miremont" />
+      <div>
+        <h1>Mémoire du Château</h1>
+        <span>3 Propositions · Fil d'Or &amp; Papier Peint</span>
+      </div>
+    </div>
+    <nav class="variant-switcher" aria-label="Choisir une proposition">
+      <button type="button" class="variant-btn active" data-variant="variant-1">1 · Salon Toile de Jouy</button>
+      <button type="button" class="variant-btn" data-variant="variant-2">2 · Filigrane Botanique</button>
+      <button type="button" class="variant-btn" data-variant="variant-3">3 · Boudoir Bleu Nuit</button>
+    </nav>
+  </header>
+
+  <main class="memoire-stage">
+    <div class="wallpaper-layer" aria-hidden="true"></div>
+
+    <div class="memoire-sheet">
+      <section class="page-hero">
+        <p class="eyebrow">Patrimoine &amp; Lignée · Château de Miremont</p>
+        <h2>La Mémoire du Château</h2>
+        <div class="rule"></div>
+        <p id="variantSubtitle">Proposition 1 — Bandes latérales en Toile de Jouy semi-transparente encadrant une feuille Crème Papier d’Art, fil d’or à gauche.</p>
+      </section>
+
+      <section id="timelineWrap" class="timeline-wrap" aria-label="Chronologie historique du Château">
+        <div class="gold-thread-track" aria-hidden="true">
+          <div id="goldThreadFill" class="gold-thread-fill"></div>
+        </div>
+        <div id="timelineList"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="chronologie-data.js"></script>
+  <script src="memoire.js"></script>
+</body>
+</html>
